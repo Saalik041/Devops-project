@@ -20,5 +20,10 @@ pipeline {
                 sh 'echo Running application tests...'
             }
         }
+         stage('Docker Build') {
+            steps {
+                sh 'docker build -t saalik123/devops-project:v1 .'
+            }
+        }
     }
 }
